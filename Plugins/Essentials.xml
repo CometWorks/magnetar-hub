@@ -43,6 +43,6 @@ Essentials by TorchAPI: https://github.com/TorchAPI/Essentials
     </SourceDirectories>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>d577769bf833d8627a144c6186612d99e5c71022</Commit>
+    <Commit>e795d9312be775fe2511eb70cd38e77981dfbf0a</Commit>
 
 </PluginData>
