@@ -3,7 +3,7 @@
   <Id>ed9619c5-b086-4d75-8f50-83af005e1623</Id>
   <RepoId>OwendB1/FactionRepSync</RepoId>
   <FriendlyName>FactionRepSync</FriendlyName>
-  <Author>OwendB1</Author>
+  <Author>OwendB</Author>
   <Tooltip>Keep members' reputation aligned with their faction, with live client synchronization.</Tooltip>
   <Description>Magnetar server plugin. Copies faction relations to human members, including offline members, and broadcasts exact reputation totals using SE's native protocol. No client plugin or mod required. Configure enablement and interval through Quasar.</Description>
   <SourceDirectories>
