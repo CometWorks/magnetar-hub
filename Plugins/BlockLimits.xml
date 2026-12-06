@@ -26,7 +26,8 @@ the blocks per grid and the small and large grids per player, can import the
 vanilla block type limits, and has !blocklimit chat commands for inspecting
 and managing limits in-game.
 
-Built on the Magnetar PluginSdk with its config UI rendered by Quasar, it also
+Built on the Magnetar PluginSdk with its config UI rendered by Quasar, where a
+rule's blocks can be searched among the server's blocks, modded ones too. It also
 exposes a cross-plugin API (BlockLimits.PluginApi.Limits.CanAdd) that other
 plugins can call to gate block placement against the configured limits.
 
@@ -41,6 +42,6 @@ BlockLimiter by N1Ran: https://github.com/N1Ran/BlockLimiter
     </SourceDirectories>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>245dd2ba0e729a2a1562d0078f1a0199a39b0c4e</Commit>
+    <Commit>ef955e828cce23df786ba688c492da9337933ff9</Commit>
 
 </PluginData>
