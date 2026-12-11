@@ -23,9 +23,9 @@
 
         With the !hangar (!h) chat commands players can save the grid they are looking
         at or one named explicitly, list their stored grids with block and PCU
-        summaries, view detailed grid info, load a grid back into the world near
-        themselves or at its original position (moved aside if something took the
-        spot), and delete entries; admins can toggle
+        summaries, view detailed grid info, load a grid back near themselves or
+        where it was saved (ships move aside if the spot is taken), undo a base
+        load, and delete entries; admins can toggle
         the plugin and check its status.
 
         Configurable options include per-player slot limits, save cooldowns, block and
@@ -46,6 +46,6 @@
     </SourceDirectories>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>1774c7099c51b25b55d196345a306b1adeef51a1</Commit>
+    <Commit>203b241de68617d90d6096f2d4da039668c0b2c1</Commit>
 
 </PluginData>
