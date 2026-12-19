@@ -38,6 +38,6 @@ Please consider supporting my work on Patreon: https://www.patreon.com/semods
     </NuGetReferences>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>fd108f627a81f8a52b404eb738e47d29589f661f</Commit>
+    <Commit>3af41a57e382c6ca28156a5b3160a729a3c719e6</Commit>
 
 </PluginData>
