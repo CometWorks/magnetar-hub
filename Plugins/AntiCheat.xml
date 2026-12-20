@@ -34,6 +34,6 @@ clear server-side trail.
         <Directory>Shared</Directory>
     </SourceDirectories>
 
-    <Commit>5756fa3824912670f2ecb15977203b8544411385</Commit>
+    <Commit>8dad22889adedf09afa7845fa592b6006941f6cd</Commit>
 
 </PluginData>
