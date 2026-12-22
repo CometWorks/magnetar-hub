@@ -41,5 +41,5 @@ All features are configurable (hot-reload); non-combat flight only.</Description
     <Runtimes>CoreCLR</Runtimes>
 
     <!-- Published GitHub snapshot commit this descriptor pins; magnetar-hub builds the plugin from this. Update on each release. -->
-    <Commit>a3ac831ef69b87a26205acced8eedf4cf667d810</Commit>
+    <Commit>ab0c702ee0efe189a9226572053c9fbf8265495c</Commit>
 </PluginData>
