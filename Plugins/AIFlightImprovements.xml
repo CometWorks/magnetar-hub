@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
+
+    <!-- The ID of your plugin, never change this -->
+    <Id>3422DDB9-CE5C-42FD-B586-BF96E5D27FA1</Id>
+
+    <!-- Repository ID (owner/repo). Dev-folder builds use the local folder;
+         this identifies the plugin in the catalog. -->
+    <RepoId>erlking/se-ai-flight-improvements</RepoId>
+
+    <!-- The name of your plugin that will appear in the plugin list -->
+    <FriendlyName>AI Flight Improvements</FriendlyName>
+
+    <!-- The author name that you want to appear in the plugin list -->
+    <Author>erlgrey</Author>
+
+    <!-- Optional tooltip for the plugin in the plugin list -->
+    <Tooltip>Makes AI Flight/Recorder block drone flights more reliable and smoother.</Tooltip>
+
+    <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
+    <Description>Server-side Harmony patches for Space Engineers autopilots:
+
+- SmoothFlight: proportional thrust control; AI Basic waypoints have turn-limited fly-through and smooth arrival. Yields to offensive combat AI and defensive AI while locking/fleeing.
+- DockingAssist: closes on target connectors and fires Connect/weld.
+- StallGuard: force-advances stalled recorder waypoints and plays their actions.
+- StuckSkipAction: restores actions skipped silently by vanilla.
+- FreezeGuard: clears stale delayed actions.
+- LoopStallWatchdog (default OFF): recovers recorder-path loops that strand away from connectors.
+
+All features are hot-reloadable and configurable.</Description>
+
+    <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. -->
+    <SourceDirectories>
+        <Directory>ServerPlugin</Directory>
+        <Directory>Shared</Directory>
+    </SourceDirectories>
+
+    <!-- The project targets net10.0 only (Math.Clamp, ReferenceEqualityComparer): without
+         this tag MagnetarLegacy (.NET Framework 4.8) servers are offered the plugin and its
+         compile fails there (review 2026-12-21, PR #262). -->
+    <Runtimes>CoreCLR</Runtimes>
+
+    <!-- Published GitHub snapshot commit this descriptor pins; magnetar-hub builds the plugin from this. Update on each release. -->
+    <Commit>d170ddeb60852e50f6e91bd7fb5efb7421979ddf</Commit>
+</PluginData>
