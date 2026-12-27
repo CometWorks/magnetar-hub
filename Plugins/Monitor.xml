@@ -30,5 +30,5 @@ A Torch build exists as source code only. It is not supported and is not publish
         <Directory>src/SenX.Monitor.Api</Directory>
         <Directory>Versioning</Directory>
     </SourceDirectories>
-    <Commit>acc419921bb7ad13df5e2d2d4690276804655adf</Commit>
+    <Commit>69d2b9e5e89ca31ea0592f001d9620f15cd611d6</Commit>
 </PluginData>
