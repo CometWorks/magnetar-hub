@@ -41,5 +41,5 @@ All features are hot-reloadable and configurable.</Description>
     <Runtimes>CoreCLR</Runtimes>
 
     <!-- Published GitHub snapshot commit this descriptor pins; magnetar-hub builds the plugin from this. Update on each release. -->
-    <Commit>d170ddeb60852e50f6e91bd7fb5efb7421979ddf</Commit>
+    <Commit>cef6a68e30dd6e2c7cddc93eff521b39d41de132</Commit>
 </PluginData>
