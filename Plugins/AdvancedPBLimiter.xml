@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <PluginData xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="GitHubPlugin">
-    <!-- MagnetarHub descriptor, copy it to the Plugins folder of the magnetar-hub repository when publishing.
+    <!-- Magnetar Hub descriptor, copy it to the Plugins folder of the magnetar-hub repository when publishing.
          Magnetar compiles the SourceDirectories below itself, from the pinned commit. The Torch build is not part of it. -->
 
     <!-- The ID of your plugin, never change this -->

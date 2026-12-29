@@ -40,6 +40,6 @@ All features are hot-reloadable and configurable.</Description>
          compile fails there (review 2026-12-21, PR #262). -->
     <Runtimes>CoreCLR</Runtimes>
 
-    <!-- Published GitHub snapshot commit this descriptor pins; magnetar-hub builds the plugin from this. Update on each release. -->
+    <!-- Published GitHub snapshot commit this descriptor pins; Magnetar Hub builds the plugin from this. Update on each release. -->
     <Commit>cef6a68e30dd6e2c7cddc93eff521b39d41de132</Commit>
 </PluginData>

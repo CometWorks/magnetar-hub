@@ -1,4 +1,4 @@
-# MagnetarHub
+# Magnetar Hub
  
 This repo contains plugins for Space Engineers 1 Dedicated Server loaded by the [Magnetar](https://github.com/CometWorks/magnetar) loader.
 
