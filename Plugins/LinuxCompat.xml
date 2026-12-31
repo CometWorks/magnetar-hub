@@ -26,8 +26,8 @@ It is added by Magnetar automatically on demand.</Description>
            Placement="Bin" />
 
     <Asset Name="NativeWrappers"
-           Url="https://github.com/CometWorks/linux-native-wrappers/releases/download/v1.0.77/se1-native-wrappers.tar.gz"
-           Sha256="31ecc0ff2bd4901b39eef301899d7adc3215a540cf4d1a7d9877a529b5a3e84f"
+           Url="https://github.com/CometWorks/linux-native-wrappers/releases/download/v1.0.86/se1-native-wrappers.tar.gz"
+           Sha256="fd6c2944258f6b15c8c6e38a1ac0f01eef2261542a8c7312a0e692e6616815cf"
            Extract="true"
            Placement="Bin" />
 
@@ -36,6 +36,6 @@ It is added by Magnetar automatically on demand.</Description>
 
     <Hidden>true</Hidden>
 
-    <Commit>14faacb6019c3509fd1fb1498bc5a93598f653f0</Commit>
+    <Commit>b45a4aa25e4778368d9baae65755ae0688cb7452</Commit>
 
 </PluginData>
