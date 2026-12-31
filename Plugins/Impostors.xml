@@ -15,5 +15,5 @@
         <Directory>Shared</Directory>
         <Directory>ImpostorsMod/Mod/Data/Scripts/Impostors/Common</Directory>
     </SourceDirectories>
-    <Commit>5f7d07da619808ded383b98943ad847ee7837b25</Commit>
+    <Commit>ba64e6f4b7d882a18ac7ad70d1b9b95c8d327c1a</Commit>
 </PluginData>
