@@ -17,10 +17,15 @@
     <Tooltip>Fixes planet bugs on the server, mostly of huge planets. Players need no plugin.</Tooltip>
 
     <!-- Optional plugin description. If omitted, this will be the same as the Tooltip. 1000 characters max. -->
-    <Description>Fixes planet bugs on the server, players need nothing:
+    <Description>Fixes planet bugs on the server.
 
+These two damage the save, so the server refuses to start if any patch fails:
 - Planets over 1049 km outer diameter (936 km for EarthLike) losing most of their terrain after a restart and for joining players, once dug into
 - Planets over 524 km (468 km) losing all their digging, or breaking, after a ship crash or voxel hand at one corner of their bounding box
+
+If the plugin fails to build, the server runs without it: check the log after updates.
+
+Also fixed:
 - Altitude of scripts and AI blocks jumping near the ground of huge planets, respawn ships and stations spawning in or above it
 - Bullets, missiles and camera blocks missing the terrain
 - Bots failing or waiting long for their paths
@@ -28,10 +33,7 @@
 
 Terrain, materials and trees stay exactly as in vanilla, so nothing desyncs.
 
-No settings.
-
-Strongly recommended: add https://steamcommunity.com/sharedfiles/filedetails/?id=3855049448 to the mod list to fix pixelation on clients, which this plugin can't.
-    </Description>
+Strongly recommended: the mod AdaptiveVoxelTiling (3855049448) fixes pixelation on clients.</Description>
 
     <!-- Only source code in the Directory entries listed in SourceDirectories is compiled. Exclude any test projects or similar. -->
     <SourceDirectories>
@@ -40,6 +42,6 @@ Strongly recommended: add https://steamcommunity.com/sharedfiles/filedetails/?id
     </SourceDirectories>
 
     <!-- The current plugin version's commit hash -->
-    <Commit>7a523df1fa41d4b4516cc57bb68daaf7e9dcf9ff</Commit>
+    <Commit>161ffd87311bf5bf7ff75e3deb644de8de952b36</Commit>
 
 </PluginData>
